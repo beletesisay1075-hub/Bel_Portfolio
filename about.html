@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Belete Sisay</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ===== Global Styling ===== */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* ===== Sidebar ===== */
+    .sidebar {
+      width: 250px;
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      box-shadow: 4px 0 15px rgba(0,0,0,0.2);
+      animation: slideInLeft 1s ease-out;
+    }
+
+    .sidebar img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #27ae60;
+      margin-bottom: 15px;
+      animation: pulse 3s infinite;
+    }
+
+    .sidebar h2 {
+      margin: 10px 0;
+      font-size: 1.4rem;
+    }
+
+    .sidebar nav {
+      display: flex;
+      flex-direction: column;
+      margin-top: 20px;
+    }
+
+    .sidebar nav a {
+      color: #ecf0f1;
+      text-decoration: none;
+      padding: 10px;
+      margin: 5px 0;
+      border-radius: 8px;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .sidebar nav a:hover, .sidebar nav a.active {
+      background: #27ae60;
+      transform: translateX(6px);
+    }
+
+    /* ===== Main Content ===== */
+    main {
+      margin-left: 270px;
+      padding: 30px;
+      flex: 1;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #2c3e50;
+      border-bottom: 3px solid #27ae60;
+      display: inline-block;
+      padding-bottom: 6px;
+      animation: zoomIn 1s ease;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      color: #34495e;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .highlight {
+      color: #27ae60;
+      font-weight: bold;
+    }
+
+    /* ===== Section Styling ===== */
+    section {
+      margin-top: 30px;
+    }
+
+    section h2 {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+      border-left: 5px solid #e67e22;
+      padding-left: 12px;
+      color: #e67e22;
+      animation: fadeInRight 1s ease-in-out;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      background: #ffffff;
+      margin: 10px 0;
+      padding: 12px 18px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: transform 0.3s, background 0.3s;
+      animation: fadeInUp 1s ease;
+    }
+
+    ul li:hover {
+      transform: translateX(10px);
+      background: #f1f8e9;
+    }
+
+    /* ===== Animations ===== */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(-40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes slideInLeft {
+      from { transform: translateX(-100%); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <img src="profile.jpg" alt="Profile Picture">
+    <h2>Belete Sisay</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="experience.html">Experience</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <h1>About Me</h1>
+    <p>
+      Hello! I am <span class="highlight">Belete Sisay</span>. 
+      I hold a <span class="highlight">Bachelor of Science in Computer Science</span> 
+      from Wollo University, Kombolcha Institute of Technology (KIOT). 
+      I am passionate about <span class="highlight">AI-driven systems</span> and <span class="highlight">fintech platforms</span>, 
+      as well as building responsive and user-friendly applications. 
+      I enjoy solving complex problems with clean, efficient code and continuously learning new technologies.
+    </p>
+
+    <p>
+      I currently live in <span class="highlight">Addis Ababa, Ethiopia</span>. 
+      Beyond programming, I am passionate about sharing knowledge through voluntary teaching, 
+      discovering innovative technologies, and maintaining a healthy lifestyle through physical exercise. 
+      I also enjoy relaxing by watching exciting sports events.
+    </p>
+
+    <!-- Hobbies -->
+    <section class="hobbies">
+      <h2>✨ My Hobbies & Interests</h2>
+      <ul>
+        <li>👨‍🏫 Teaching voluntarily & tutoring</li>
+        <li>💻 Coding & exploring new technologies</li>
+        <li>🤝 Voluntary activities</li>
+        <li>🏋️ Physical exercise & fitness</li>
+        <li>⚽ Watching and enjoying sports</li>
+      </ul>
+    </section>
+
+    <!-- Career Objective -->
+    <section class="resume">
+      <h2>📄 Career Objective & Resume Queries</h2>
+      <ul>
+        <li>💡 Open to roles in <span class="highlight">backend development</span>, <span class="highlight">cloud systems</span>, and <span class="highlight">embedded C programming</span>.</li>
+        <li>🌍 Interested in contributing to innovative projects that impact real-world communities.</li>
+        <li>🤝 Eager to join collaborative, diverse teams that encourage <span class="highlight">continuous learning & mentorship</span>.</li>
+        <li>🚀 Long-term goal: specialize in <span class="highlight">AI-driven systems</span> and <span class="highlight">fintech platforms</span>.</li>
+        <li>🔥 Highly <span class="highlight">motivated</span>, adaptable, and committed to continuous growth with strong <span class="highlight">teamwork</span> and collaboration skills.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications - Belete Sisay</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #eef2f3, #8e9eab);
+      color: #2c3e50;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 160px;
+      height: 100%;
+      background: rgba(219, 213, 213, 0.9);
+      color: #fff;
+      padding: 15px 10px;
+      text-align: center;
+      border-right: 3px solid #27ae60;
+    }
+
+    .sidebar img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      margin-bottom: 12px;
+      border: 3px solid #27ae60;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 18px;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    .sidebar nav a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      margin: 10px 0;
+      font-size: 0.95rem;
+      padding: 6px;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .sidebar nav a:hover,
+    .sidebar nav a.active {
+      background: #27ae60;
+      color: #fff;
+      transform: translateX(6px);
+    }
+
+    /* Main Content */
+    main {
+      margin-left: 180px;
+      padding: 40px 25px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 35px;
+      color: #1e3c72;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+
+    .cert-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      max-width: 950px;
+      margin: auto;
+    }
+
+    .cert-card {
+      background: #fff;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: 2px solid transparent;
+    }
+
+    .cert-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 28px rgba(0,0,0,0.25);
+      border: 2px solid #27ae60;
+    }
+
+    .cert-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+      color: #2980b9;
+    }
+
+    .cert-card p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .cert-btn {
+      display: inline-block;
+      background: #27ae60;
+      color: #fff;
+      text-decoration: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      transition: all 0.3s;
+      font-size: 0.9rem;
+    }
+
+    .cert-btn:hover {
+      background: #219150;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 120px;
+      }
+      main {
+        margin-left: 135px;
+      }
+      .cert-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <img src="profile.jpg" alt="Profile Picture">
+    <h2>Belete</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="experience.html">Experience</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html">Contact</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="certifications.html" class="active">Certifications</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <h1>📜 My Certifications</h1>
+    <div class="cert-list">
+      
+      <div class="cert-card">
+        <h3>Voluntary Tutorial</h3>
+        <p>🏫 Wollo University</p>
+        <a href="certificates/wollo_tutorial.jpg" target="_blank" class="cert-btn">View Certificate</a>
+      </div>
+
+      <div class="cert-card">
+        <h3>Fundamental Programming</h3>
+        <p>💻 Udacity</p>
+        <a href="certificates/udacity.jpg" target="_blank" class="cert-btn">View Certificate</a>
+      </div>
+
+      <div class="cert-card">
+        <h3>Digital Literacy Skill</h3>
+        <p>🌐 Certified</p>
+        <a href="certificates/digital_literacy.jpg" target="_blank" class="cert-btn">View Certificate</a>
+      </div>
+
+      <div class="cert-card">
+        <h3>Exit Exam High Scorer</h3>
+        <p>🏅 Wollo University</p>
+        <a href="certificates/exit_exam.jpg" target="_blank" class="cert-btn">View Certificate</a>
+      </div>
+
+    </div>
+  </main>
+</body>
+</html>

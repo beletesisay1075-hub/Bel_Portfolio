@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Belete Sisay</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function() {
+      emailjs.init("5DseJSjgl9Ly7mcu0"); // ✅ Your Public Key
+    })();
+
+    function sendMail(event) {
+      event.preventDefault();
+
+      emailjs.send("service_i4d71qm", "template_3l7xhl7", {
+          from_name: document.getElementById("name").value,
+          from_email: document.getElementById("email").value,
+          message: document.getElementById("message").value
+      })
+      .then(function() {
+         alert("✅ Message sent successfully!");
+         document.getElementById("contact-form").reset();
+      }, function(error) {
+         alert("❌ Failed to send message. Error: " + JSON.stringify(error));
+      });
+    }
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #eef2f3, #8e9eab);
+      color: #2c3e50;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 160px;
+      height: 100%;
+      background: rgba(155, 152, 163, 0.9);
+      color: #fff;
+      padding: 15px 10px;
+      text-align: center;
+      border-right: 3px solid hsl(0, 63%, 42%);
+    }
+
+    .sidebar img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      margin-bottom: 12px;
+      border: 3px solid #27ae60;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 18px;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    .sidebar nav a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      margin: 10px 0;
+      font-size: 0.95rem;
+      padding: 6px;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .sidebar nav a:hover,
+    .sidebar nav a.active {
+      background: #27ae60;
+      color: #fff;
+      transform: translateX(6px);
+    }
+
+    /* Main Content */
+    main {
+      margin-left: 180px;
+      padding: 40px 25px;
+      max-width: 850px;
+      margin-right: auto;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 25px;
+      color: #1e3c72;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+      border-bottom: 3px solid #27ae60;
+      display: inline-block;
+      padding-bottom: 6px;
+    }
+
+    .contact-info {
+      margin-bottom: 30px;
+      font-size: 1.05rem;
+      color: #34495e;
+      text-align: center;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    .contact-info span {
+      color: #27ae60;
+      font-weight: bold;
+    }
+
+    /* Social Links */
+    .social-links {
+      margin: 25px 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .social-links a {
+      flex: 1;
+      max-width: 160px;
+      text-align: center;
+      padding: 12px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      color: white;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .social-links a:hover {
+      transform: translateY(-4px) scale(1.05);
+    }
+
+    .telegram {
+      background: #0088cc;
+    }
+
+    .whatsapp {
+      background: #25d366;
+    }
+
+    /* Form */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 25px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+
+    input, textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      width: 100%;
+      transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #27ae60;
+      box-shadow: 0 0 8px rgba(39, 174, 96, 0.3);
+      outline: none;
+    }
+
+    button {
+      padding: 12px;
+      background: #27ae60;
+      border: none;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: #219150;
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 120px;
+      }
+      main {
+        margin-left: 135px;
+      }
+      .social-links {
+        flex-direction: column;
+        align-items: center;
+      }
+      .social-links a {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <img src="profile.jpg" alt="Profile Picture">
+    <h2>Belete Sisay</h2>
+    <nav>  
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="experience.html">Experience</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <h1>📩 Contact Me</h1>
+    <div class="contact-info">
+      <p>📍 Location: <span>Addis Ababa, Ethiopia</span></p>
+      <p>📧 Feel free to reach me directly 👇</p>
+
+      <!-- ✅ Social Media Links -->
+      <div class="social-links">
+        <a href="https://t.me/#" target="_blank" class="telegram">💬 Telegram</a>
+        <a href="https://wa.me/YourPhoneNumber" target="_blank" class="whatsapp">📱 WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- ✅ Contact Form -->
+    <form id="contact-form" onsubmit="sendMail(event)">
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+      <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+</body>
+</html>
